@@ -1,0 +1,379 @@
+student_username,subject,term,score,level,points
+brian.omondi,English,Term 1 2026,75,EE2,7
+brian.omondi,English,Term 2 2026,80,EE2,7
+brian.omondi,English,Term 3 2026,85,EE2,7
+brian.omondi,Kiswahili,Term 1 2026,90,EE1,8
+brian.omondi,Kiswahili,Term 2 2026,96,EE1,8
+brian.omondi,Kiswahili,Term 3 2026,96,EE1,8
+brian.omondi,Mathematics,Term 1 2026,50,ME2,5
+brian.omondi,Mathematics,Term 2 2026,55,ME2,5
+brian.omondi,Mathematics,Term 3 2026,56,ME2,5
+brian.omondi,Integrated Science,Term 1 2026,70,ME1,6
+brian.omondi,Integrated Science,Term 2 2026,69,ME1,6
+brian.omondi,Integrated Science,Term 3 2026,70,ME1,6
+brian.omondi,Social Studies,Term 1 2026,71,ME1,6
+brian.omondi,Social Studies,Term 2 2026,80,EE2,7
+brian.omondi,Social Studies,Term 3 2026,77,EE2,7
+brian.omondi,Religious Education (CRE),Term 1 2026,75,EE2,7
+brian.omondi,Religious Education (CRE),Term 2 2026,76,EE2,7
+brian.omondi,Religious Education (CRE),Term 3 2026,80,EE2,7
+brian.omondi,Pre-Technical Studies,Term 1 2026,68,ME1,6
+brian.omondi,Pre-Technical Studies,Term 2 2026,68,ME1,6
+brian.omondi,Pre-Technical Studies,Term 3 2026,70,ME1,6
+brian.omondi,Agriculture,Term 1 2026,79,EE2,7
+brian.omondi,Agriculture,Term 2 2026,78,EE2,7
+brian.omondi,Agriculture,Term 3 2026,86,EE2,7
+brian.omondi,Creative Arts and Sports,Term 1 2026,84,EE2,7
+brian.omondi,Creative Arts and Sports,Term 2 2026,83,EE2,7
+brian.omondi,Creative Arts and Sports,Term 3 2026,94,EE1,8
+cynthia.wambui,English,Term 1 2026,76,EE2,7
+cynthia.wambui,English,Term 2 2026,73,ME1,6
+cynthia.wambui,English,Term 3 2026,71,ME1,6
+cynthia.wambui,Kiswahili,Term 1 2026,78,EE2,7
+cynthia.wambui,Kiswahili,Term 2 2026,78,EE2,7
+cynthia.wambui,Kiswahili,Term 3 2026,82,EE2,7
+cynthia.wambui,Mathematics,Term 1 2026,73,ME1,6
+cynthia.wambui,Mathematics,Term 2 2026,67,ME1,6
+cynthia.wambui,Mathematics,Term 3 2026,68,ME1,6
+cynthia.wambui,Integrated Science,Term 1 2026,63,ME1,6
+cynthia.wambui,Integrated Science,Term 2 2026,68,ME1,6
+cynthia.wambui,Integrated Science,Term 3 2026,69,ME1,6
+cynthia.wambui,Social Studies,Term 1 2026,68,ME1,6
+cynthia.wambui,Social Studies,Term 2 2026,66,ME1,6
+cynthia.wambui,Social Studies,Term 3 2026,65,ME1,6
+cynthia.wambui,Religious Education (CRE),Term 1 2026,73,ME1,6
+cynthia.wambui,Religious Education (CRE),Term 2 2026,69,ME1,6
+cynthia.wambui,Religious Education (CRE),Term 3 2026,67,ME1,6
+cynthia.wambui,Pre-Technical Studies,Term 1 2026,65,ME1,6
+cynthia.wambui,Pre-Technical Studies,Term 2 2026,65,ME1,6
+cynthia.wambui,Pre-Technical Studies,Term 3 2026,59,ME1,6
+cynthia.wambui,Agriculture,Term 1 2026,88,EE2,7
+cynthia.wambui,Agriculture,Term 2 2026,83,EE2,7
+cynthia.wambui,Agriculture,Term 3 2026,87,EE2,7
+cynthia.wambui,Creative Arts and Sports,Term 1 2026,85,EE2,7
+cynthia.wambui,Creative Arts and Sports,Term 2 2026,88,EE2,7
+cynthia.wambui,Creative Arts and Sports,Term 3 2026,83,EE2,7
+dennis.mwangi,English,Term 1 2026,81,EE2,7
+dennis.mwangi,English,Term 2 2026,86,EE2,7
+dennis.mwangi,English,Term 3 2026,83,EE2,7
+dennis.mwangi,Kiswahili,Term 1 2026,56,ME2,5
+dennis.mwangi,Kiswahili,Term 2 2026,57,ME2,5
+dennis.mwangi,Kiswahili,Term 3 2026,63,ME1,6
+dennis.mwangi,Mathematics,Term 1 2026,70,ME1,6
+dennis.mwangi,Mathematics,Term 2 2026,75,EE2,7
+dennis.mwangi,Mathematics,Term 3 2026,72,ME1,6
+dennis.mwangi,Integrated Science,Term 1 2026,55,ME2,5
+dennis.mwangi,Integrated Science,Term 2 2026,62,ME1,6
+dennis.mwangi,Integrated Science,Term 3 2026,61,ME1,6
+dennis.mwangi,Social Studies,Term 1 2026,67,ME1,6
+dennis.mwangi,Social Studies,Term 2 2026,63,ME1,6
+dennis.mwangi,Social Studies,Term 3 2026,72,ME1,6
+dennis.mwangi,Religious Education (CRE),Term 1 2026,53,ME2,5
+dennis.mwangi,Religious Education (CRE),Term 2 2026,59,ME1,6
+dennis.mwangi,Religious Education (CRE),Term 3 2026,64,ME1,6
+dennis.mwangi,Pre-Technical Studies,Term 1 2026,65,ME1,6
+dennis.mwangi,Pre-Technical Studies,Term 2 2026,63,ME1,6
+dennis.mwangi,Pre-Technical Studies,Term 3 2026,64,ME1,6
+dennis.mwangi,Agriculture,Term 1 2026,49,ME2,5
+dennis.mwangi,Agriculture,Term 2 2026,60,ME1,6
+dennis.mwangi,Agriculture,Term 3 2026,54,ME2,5
+dennis.mwangi,Creative Arts and Sports,Term 1 2026,59,ME1,6
+dennis.mwangi,Creative Arts and Sports,Term 2 2026,64,ME1,6
+dennis.mwangi,Creative Arts and Sports,Term 3 2026,65,ME1,6
+esther.akinyi,English,Term 1 2026,69,ME1,6
+esther.akinyi,English,Term 2 2026,68,ME1,6
+esther.akinyi,English,Term 3 2026,69,ME1,6
+esther.akinyi,Kiswahili,Term 1 2026,65,ME1,6
+esther.akinyi,Kiswahili,Term 2 2026,70,ME1,6
+esther.akinyi,Kiswahili,Term 3 2026,73,ME1,6
+esther.akinyi,Mathematics,Term 1 2026,80,EE2,7
+esther.akinyi,Mathematics,Term 2 2026,84,EE2,7
+esther.akinyi,Mathematics,Term 3 2026,79,EE2,7
+esther.akinyi,Integrated Science,Term 1 2026,81,EE2,7
+esther.akinyi,Integrated Science,Term 2 2026,86,EE2,7
+esther.akinyi,Integrated Science,Term 3 2026,87,EE2,7
+esther.akinyi,Social Studies,Term 1 2026,69,ME1,6
+esther.akinyi,Social Studies,Term 2 2026,76,EE2,7
+esther.akinyi,Social Studies,Term 3 2026,80,EE2,7
+esther.akinyi,Religious Education (CRE),Term 1 2026,81,EE2,7
+esther.akinyi,Religious Education (CRE),Term 2 2026,77,EE2,7
+esther.akinyi,Religious Education (CRE),Term 3 2026,80,EE2,7
+esther.akinyi,Pre-Technical Studies,Term 1 2026,78,EE2,7
+esther.akinyi,Pre-Technical Studies,Term 2 2026,76,EE2,7
+esther.akinyi,Pre-Technical Studies,Term 3 2026,76,EE2,7
+esther.akinyi,Agriculture,Term 1 2026,70,ME1,6
+esther.akinyi,Agriculture,Term 2 2026,63,ME1,6
+esther.akinyi,Agriculture,Term 3 2026,68,ME1,6
+esther.akinyi,Creative Arts and Sports,Term 1 2026,85,EE2,7
+esther.akinyi,Creative Arts and Sports,Term 2 2026,79,EE2,7
+esther.akinyi,Creative Arts and Sports,Term 3 2026,86,EE2,7
+felix.kariuki,English,Term 1 2026,61,ME1,6
+felix.kariuki,English,Term 2 2026,57,ME2,5
+felix.kariuki,English,Term 3 2026,64,ME1,6
+felix.kariuki,Kiswahili,Term 1 2026,66,ME1,6
+felix.kariuki,Kiswahili,Term 2 2026,72,ME1,6
+felix.kariuki,Kiswahili,Term 3 2026,76,EE2,7
+felix.kariuki,Mathematics,Term 1 2026,49,ME2,5
+felix.kariuki,Mathematics,Term 2 2026,50,ME2,5
+felix.kariuki,Mathematics,Term 3 2026,60,ME1,6
+felix.kariuki,Integrated Science,Term 1 2026,50,ME2,5
+felix.kariuki,Integrated Science,Term 2 2026,56,ME2,5
+felix.kariuki,Integrated Science,Term 3 2026,55,ME2,5
+felix.kariuki,Social Studies,Term 1 2026,45,ME2,5
+felix.kariuki,Social Studies,Term 2 2026,54,ME2,5
+felix.kariuki,Social Studies,Term 3 2026,59,ME1,6
+felix.kariuki,Religious Education (CRE),Term 1 2026,63,ME1,6
+felix.kariuki,Religious Education (CRE),Term 2 2026,69,ME1,6
+felix.kariuki,Religious Education (CRE),Term 3 2026,69,ME1,6
+felix.kariuki,Pre-Technical Studies,Term 1 2026,60,ME1,6
+felix.kariuki,Pre-Technical Studies,Term 2 2026,70,ME1,6
+felix.kariuki,Pre-Technical Studies,Term 3 2026,69,ME1,6
+felix.kariuki,Agriculture,Term 1 2026,54,ME2,5
+felix.kariuki,Agriculture,Term 2 2026,54,ME2,5
+felix.kariuki,Agriculture,Term 3 2026,60,ME1,6
+felix.kariuki,Creative Arts and Sports,Term 1 2026,52,ME2,5
+felix.kariuki,Creative Arts and Sports,Term 2 2026,57,ME2,5
+felix.kariuki,Creative Arts and Sports,Term 3 2026,63,ME1,6
+gloria.chebet,English,Term 1 2026,72,ME1,6
+gloria.chebet,English,Term 2 2026,72,ME1,6
+gloria.chebet,English,Term 3 2026,72,ME1,6
+gloria.chebet,Kiswahili,Term 1 2026,65,ME1,6
+gloria.chebet,Kiswahili,Term 2 2026,65,ME1,6
+gloria.chebet,Kiswahili,Term 3 2026,63,ME1,6
+gloria.chebet,Mathematics,Term 1 2026,66,ME1,6
+gloria.chebet,Mathematics,Term 2 2026,64,ME1,6
+gloria.chebet,Mathematics,Term 3 2026,65,ME1,6
+gloria.chebet,Integrated Science,Term 1 2026,69,ME1,6
+gloria.chebet,Integrated Science,Term 2 2026,62,ME1,6
+gloria.chebet,Integrated Science,Term 3 2026,60,ME1,6
+gloria.chebet,Social Studies,Term 1 2026,89,EE2,7
+gloria.chebet,Social Studies,Term 2 2026,91,EE1,8
+gloria.chebet,Social Studies,Term 3 2026,92,EE1,8
+gloria.chebet,Religious Education (CRE),Term 1 2026,69,ME1,6
+gloria.chebet,Religious Education (CRE),Term 2 2026,65,ME1,6
+gloria.chebet,Religious Education (CRE),Term 3 2026,69,ME1,6
+gloria.chebet,Pre-Technical Studies,Term 1 2026,89,EE2,7
+gloria.chebet,Pre-Technical Studies,Term 2 2026,88,EE2,7
+gloria.chebet,Pre-Technical Studies,Term 3 2026,89,EE2,7
+gloria.chebet,Agriculture,Term 1 2026,69,ME1,6
+gloria.chebet,Agriculture,Term 2 2026,62,ME1,6
+gloria.chebet,Agriculture,Term 3 2026,65,ME1,6
+gloria.chebet,Creative Arts and Sports,Term 1 2026,62,ME1,6
+gloria.chebet,Creative Arts and Sports,Term 2 2026,64,ME1,6
+gloria.chebet,Creative Arts and Sports,Term 3 2026,68,ME1,6
+hassan.abdi,English,Term 1 2026,53,ME2,5
+hassan.abdi,English,Term 2 2026,55,ME2,5
+hassan.abdi,English,Term 3 2026,56,ME2,5
+hassan.abdi,Kiswahili,Term 1 2026,61,ME1,6
+hassan.abdi,Kiswahili,Term 2 2026,62,ME1,6
+hassan.abdi,Kiswahili,Term 3 2026,61,ME1,6
+hassan.abdi,Mathematics,Term 1 2026,46,ME2,5
+hassan.abdi,Mathematics,Term 2 2026,48,ME2,5
+hassan.abdi,Mathematics,Term 3 2026,52,ME2,5
+hassan.abdi,Integrated Science,Term 1 2026,62,ME1,6
+hassan.abdi,Integrated Science,Term 2 2026,68,ME1,6
+hassan.abdi,Integrated Science,Term 3 2026,65,ME1,6
+hassan.abdi,Social Studies,Term 1 2026,76,EE2,7
+hassan.abdi,Social Studies,Term 2 2026,79,EE2,7
+hassan.abdi,Social Studies,Term 3 2026,81,EE2,7
+hassan.abdi,Religious Education (CRE),Term 1 2026,75,EE2,7
+hassan.abdi,Religious Education (CRE),Term 2 2026,77,EE2,7
+hassan.abdi,Religious Education (CRE),Term 3 2026,82,EE2,7
+hassan.abdi,Pre-Technical Studies,Term 1 2026,57,ME2,5
+hassan.abdi,Pre-Technical Studies,Term 2 2026,58,ME1,6
+hassan.abdi,Pre-Technical Studies,Term 3 2026,63,ME1,6
+hassan.abdi,Agriculture,Term 1 2026,65,ME1,6
+hassan.abdi,Agriculture,Term 2 2026,62,ME1,6
+hassan.abdi,Agriculture,Term 3 2026,71,ME1,6
+hassan.abdi,Creative Arts and Sports,Term 1 2026,58,ME1,6
+hassan.abdi,Creative Arts and Sports,Term 2 2026,58,ME1,6
+hassan.abdi,Creative Arts and Sports,Term 3 2026,56,ME2,5
+irene.nyambura,English,Term 1 2026,58,ME1,6
+irene.nyambura,English,Term 2 2026,67,ME1,6
+irene.nyambura,English,Term 3 2026,66,ME1,6
+irene.nyambura,Kiswahili,Term 1 2026,64,ME1,6
+irene.nyambura,Kiswahili,Term 2 2026,65,ME1,6
+irene.nyambura,Kiswahili,Term 3 2026,70,ME1,6
+irene.nyambura,Mathematics,Term 1 2026,56,ME2,5
+irene.nyambura,Mathematics,Term 2 2026,65,ME1,6
+irene.nyambura,Mathematics,Term 3 2026,63,ME1,6
+irene.nyambura,Integrated Science,Term 1 2026,49,ME2,5
+irene.nyambura,Integrated Science,Term 2 2026,56,ME2,5
+irene.nyambura,Integrated Science,Term 3 2026,59,ME1,6
+irene.nyambura,Social Studies,Term 1 2026,62,ME1,6
+irene.nyambura,Social Studies,Term 2 2026,63,ME1,6
+irene.nyambura,Social Studies,Term 3 2026,67,ME1,6
+irene.nyambura,Religious Education (CRE),Term 1 2026,64,ME1,6
+irene.nyambura,Religious Education (CRE),Term 2 2026,65,ME1,6
+irene.nyambura,Religious Education (CRE),Term 3 2026,67,ME1,6
+irene.nyambura,Pre-Technical Studies,Term 1 2026,59,ME1,6
+irene.nyambura,Pre-Technical Studies,Term 2 2026,65,ME1,6
+irene.nyambura,Pre-Technical Studies,Term 3 2026,66,ME1,6
+irene.nyambura,Agriculture,Term 1 2026,41,ME2,5
+irene.nyambura,Agriculture,Term 2 2026,43,ME2,5
+irene.nyambura,Agriculture,Term 3 2026,45,ME2,5
+irene.nyambura,Creative Arts and Sports,Term 1 2026,53,ME2,5
+irene.nyambura,Creative Arts and Sports,Term 2 2026,54,ME2,5
+irene.nyambura,Creative Arts and Sports,Term 3 2026,58,ME1,6
+joel.omondi,English,Term 1 2026,98,EE1,8
+joel.omondi,English,Term 2 2026,98,EE1,8
+joel.omondi,English,Term 3 2026,98,EE1,8
+joel.omondi,Kiswahili,Term 1 2026,79,EE2,7
+joel.omondi,Kiswahili,Term 2 2026,90,EE1,8
+joel.omondi,Kiswahili,Term 3 2026,90,EE1,8
+joel.omondi,Mathematics,Term 1 2026,83,EE2,7
+joel.omondi,Mathematics,Term 2 2026,88,EE2,7
+joel.omondi,Mathematics,Term 3 2026,93,EE1,8
+joel.omondi,Integrated Science,Term 1 2026,77,EE2,7
+joel.omondi,Integrated Science,Term 2 2026,81,EE2,7
+joel.omondi,Integrated Science,Term 3 2026,82,EE2,7
+joel.omondi,Social Studies,Term 1 2026,80,EE2,7
+joel.omondi,Social Studies,Term 2 2026,81,EE2,7
+joel.omondi,Social Studies,Term 3 2026,81,EE2,7
+joel.omondi,Religious Education (CRE),Term 1 2026,84,EE2,7
+joel.omondi,Religious Education (CRE),Term 2 2026,88,EE2,7
+joel.omondi,Religious Education (CRE),Term 3 2026,91,EE1,8
+joel.omondi,Pre-Technical Studies,Term 1 2026,89,EE2,7
+joel.omondi,Pre-Technical Studies,Term 2 2026,89,EE2,7
+joel.omondi,Pre-Technical Studies,Term 3 2026,88,EE2,7
+joel.omondi,Agriculture,Term 1 2026,61,ME1,6
+joel.omondi,Agriculture,Term 2 2026,65,ME1,6
+joel.omondi,Agriculture,Term 3 2026,63,ME1,6
+joel.omondi,Creative Arts and Sports,Term 1 2026,82,EE2,7
+joel.omondi,Creative Arts and Sports,Term 2 2026,80,EE2,7
+joel.omondi,Creative Arts and Sports,Term 3 2026,82,EE2,7
+kendi.muthoni,English,Term 1 2026,66,ME1,6
+kendi.muthoni,English,Term 2 2026,70,ME1,6
+kendi.muthoni,English,Term 3 2026,64,ME1,6
+kendi.muthoni,Kiswahili,Term 1 2026,50,ME2,5
+kendi.muthoni,Kiswahili,Term 2 2026,53,ME2,5
+kendi.muthoni,Kiswahili,Term 3 2026,52,ME2,5
+kendi.muthoni,Mathematics,Term 1 2026,60,ME1,6
+kendi.muthoni,Mathematics,Term 2 2026,63,ME1,6
+kendi.muthoni,Mathematics,Term 3 2026,65,ME1,6
+kendi.muthoni,Integrated Science,Term 1 2026,66,ME1,6
+kendi.muthoni,Integrated Science,Term 2 2026,65,ME1,6
+kendi.muthoni,Integrated Science,Term 3 2026,68,ME1,6
+kendi.muthoni,Social Studies,Term 1 2026,46,ME2,5
+kendi.muthoni,Social Studies,Term 2 2026,48,ME2,5
+kendi.muthoni,Social Studies,Term 3 2026,50,ME2,5
+kendi.muthoni,Religious Education (CRE),Term 1 2026,55,ME2,5
+kendi.muthoni,Religious Education (CRE),Term 2 2026,54,ME2,5
+kendi.muthoni,Religious Education (CRE),Term 3 2026,49,ME2,5
+kendi.muthoni,Pre-Technical Studies,Term 1 2026,60,ME1,6
+kendi.muthoni,Pre-Technical Studies,Term 2 2026,60,ME1,6
+kendi.muthoni,Pre-Technical Studies,Term 3 2026,58,ME1,6
+kendi.muthoni,Agriculture,Term 1 2026,59,ME1,6
+kendi.muthoni,Agriculture,Term 2 2026,55,ME2,5
+kendi.muthoni,Agriculture,Term 3 2026,57,ME2,5
+kendi.muthoni,Creative Arts and Sports,Term 1 2026,62,ME1,6
+kendi.muthoni,Creative Arts and Sports,Term 2 2026,56,ME2,5
+kendi.muthoni,Creative Arts and Sports,Term 3 2026,61,ME1,6
+kevin.maina,English,Term 1 2026,62,ME1,6
+kevin.maina,English,Term 2 2026,59,ME1,6
+kevin.maina,English,Term 3 2026,68,ME1,6
+kevin.maina,Kiswahili,Term 1 2026,71,ME1,6
+kevin.maina,Kiswahili,Term 2 2026,70,ME1,6
+kevin.maina,Kiswahili,Term 3 2026,64,ME1,6
+kevin.maina,Mathematics,Term 1 2026,75,EE2,7
+kevin.maina,Mathematics,Term 2 2026,75,EE2,7
+kevin.maina,Mathematics,Term 3 2026,75,EE2,7
+kevin.maina,Integrated Science,Term 1 2026,65,ME1,6
+kevin.maina,Integrated Science,Term 2 2026,74,ME1,6
+kevin.maina,Integrated Science,Term 3 2026,71,ME1,6
+kevin.maina,Social Studies,Term 1 2026,75,EE2,7
+kevin.maina,Social Studies,Term 2 2026,73,ME1,6
+kevin.maina,Social Studies,Term 3 2026,76,EE2,7
+kevin.maina,Religious Education (CRE),Term 1 2026,68,ME1,6
+kevin.maina,Religious Education (CRE),Term 2 2026,74,ME1,6
+kevin.maina,Religious Education (CRE),Term 3 2026,67,ME1,6
+kevin.maina,Pre-Technical Studies,Term 1 2026,58,ME1,6
+kevin.maina,Pre-Technical Studies,Term 2 2026,58,ME1,6
+kevin.maina,Pre-Technical Studies,Term 3 2026,57,ME2,5
+kevin.maina,Agriculture,Term 1 2026,64,ME1,6
+kevin.maina,Agriculture,Term 2 2026,72,ME1,6
+kevin.maina,Agriculture,Term 3 2026,66,ME1,6
+kevin.maina,Creative Arts and Sports,Term 1 2026,77,EE2,7
+kevin.maina,Creative Arts and Sports,Term 2 2026,82,EE2,7
+kevin.maina,Creative Arts and Sports,Term 3 2026,78,EE2,7
+lavender.atieno,English,Term 1 2026,35,AE1,4
+lavender.atieno,English,Term 2 2026,34,AE1,4
+lavender.atieno,English,Term 3 2026,33,AE1,4
+lavender.atieno,Kiswahili,Term 1 2026,28,AE2,3
+lavender.atieno,Kiswahili,Term 2 2026,32,AE1,4
+lavender.atieno,Kiswahili,Term 3 2026,37,AE1,4
+lavender.atieno,Mathematics,Term 1 2026,43,ME2,5
+lavender.atieno,Mathematics,Term 2 2026,40,AE1,4
+lavender.atieno,Mathematics,Term 3 2026,46,ME2,5
+lavender.atieno,Integrated Science,Term 1 2026,32,AE1,4
+lavender.atieno,Integrated Science,Term 2 2026,36,AE1,4
+lavender.atieno,Integrated Science,Term 3 2026,38,AE1,4
+lavender.atieno,Social Studies,Term 1 2026,25,AE2,3
+lavender.atieno,Social Studies,Term 2 2026,25,AE2,3
+lavender.atieno,Social Studies,Term 3 2026,24,AE2,3
+lavender.atieno,Religious Education (CRE),Term 1 2026,46,ME2,5
+lavender.atieno,Religious Education (CRE),Term 2 2026,41,ME2,5
+lavender.atieno,Religious Education (CRE),Term 3 2026,45,ME2,5
+lavender.atieno,Pre-Technical Studies,Term 1 2026,40,AE1,4
+lavender.atieno,Pre-Technical Studies,Term 2 2026,40,AE1,4
+lavender.atieno,Pre-Technical Studies,Term 3 2026,47,ME2,5
+lavender.atieno,Agriculture,Term 1 2026,31,AE1,4
+lavender.atieno,Agriculture,Term 2 2026,33,AE1,4
+lavender.atieno,Agriculture,Term 3 2026,32,AE1,4
+lavender.atieno,Creative Arts and Sports,Term 1 2026,33,AE1,4
+lavender.atieno,Creative Arts and Sports,Term 2 2026,35,AE1,4
+lavender.atieno,Creative Arts and Sports,Term 3 2026,33,AE1,4
+moses.barasa,English,Term 1 2026,65,ME1,6
+moses.barasa,English,Term 2 2026,64,ME1,6
+moses.barasa,English,Term 3 2026,57,ME2,5
+moses.barasa,Kiswahili,Term 1 2026,62,ME1,6
+moses.barasa,Kiswahili,Term 2 2026,63,ME1,6
+moses.barasa,Kiswahili,Term 3 2026,67,ME1,6
+moses.barasa,Mathematics,Term 1 2026,65,ME1,6
+moses.barasa,Mathematics,Term 2 2026,62,ME1,6
+moses.barasa,Mathematics,Term 3 2026,67,ME1,6
+moses.barasa,Integrated Science,Term 1 2026,69,ME1,6
+moses.barasa,Integrated Science,Term 2 2026,71,ME1,6
+moses.barasa,Integrated Science,Term 3 2026,70,ME1,6
+moses.barasa,Social Studies,Term 1 2026,55,ME2,5
+moses.barasa,Social Studies,Term 2 2026,53,ME2,5
+moses.barasa,Social Studies,Term 3 2026,55,ME2,5
+moses.barasa,Religious Education (CRE),Term 1 2026,61,ME1,6
+moses.barasa,Religious Education (CRE),Term 2 2026,65,ME1,6
+moses.barasa,Religious Education (CRE),Term 3 2026,59,ME1,6
+moses.barasa,Pre-Technical Studies,Term 1 2026,67,ME1,6
+moses.barasa,Pre-Technical Studies,Term 2 2026,62,ME1,6
+moses.barasa,Pre-Technical Studies,Term 3 2026,63,ME1,6
+moses.barasa,Agriculture,Term 1 2026,58,ME1,6
+moses.barasa,Agriculture,Term 2 2026,61,ME1,6
+moses.barasa,Agriculture,Term 3 2026,63,ME1,6
+moses.barasa,Creative Arts and Sports,Term 1 2026,69,ME1,6
+moses.barasa,Creative Arts and Sports,Term 2 2026,71,ME1,6
+moses.barasa,Creative Arts and Sports,Term 3 2026,73,ME1,6
+naomi.chebet,English,Term 1 2026,36,AE1,4
+naomi.chebet,English,Term 2 2026,40,AE1,4
+naomi.chebet,English,Term 3 2026,38,AE1,4
+naomi.chebet,Kiswahili,Term 1 2026,46,ME2,5
+naomi.chebet,Kiswahili,Term 2 2026,40,AE1,4
+naomi.chebet,Kiswahili,Term 3 2026,40,AE1,4
+naomi.chebet,Mathematics,Term 1 2026,53,ME2,5
+naomi.chebet,Mathematics,Term 2 2026,54,ME2,5
+naomi.chebet,Mathematics,Term 3 2026,52,ME2,5
+naomi.chebet,Integrated Science,Term 1 2026,40,AE1,4
+naomi.chebet,Integrated Science,Term 2 2026,43,ME2,5
+naomi.chebet,Integrated Science,Term 3 2026,37,AE1,4
+naomi.chebet,Social Studies,Term 1 2026,44,ME2,5
+naomi.chebet,Social Studies,Term 2 2026,47,ME2,5
+naomi.chebet,Social Studies,Term 3 2026,42,ME2,5
+naomi.chebet,Religious Education (CRE),Term 1 2026,44,ME2,5
+naomi.chebet,Religious Education (CRE),Term 2 2026,45,ME2,5
+naomi.chebet,Religious Education (CRE),Term 3 2026,39,AE1,4
+naomi.chebet,Pre-Technical Studies,Term 1 2026,50,ME2,5
+naomi.chebet,Pre-Technical Studies,Term 2 2026,49,ME2,5
+naomi.chebet,Pre-Technical Studies,Term 3 2026,47,ME2,5
+naomi.chebet,Agriculture,Term 1 2026,48,ME2,5
+naomi.chebet,Agriculture,Term 2 2026,47,ME2,5
+naomi.chebet,Agriculture,Term 3 2026,49,ME2,5
+naomi.chebet,Creative Arts and Sports,Term 1 2026,67,ME1,6
+naomi.chebet,Creative Arts and Sports,Term 2 2026,68,ME1,6
+naomi.chebet,Creative Arts and Sports,Term 3 2026,67,ME1,6
