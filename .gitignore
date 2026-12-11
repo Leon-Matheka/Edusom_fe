@@ -1,0 +1,16 @@
+# Python / Django
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+.env
+db.sqlite3
+backend/database/seed_data/login_credentials.csv
+
+# Node
+node_modules/
+frontend/dist/
+
+# OS
+Thumbs.db
+.DS_Store
